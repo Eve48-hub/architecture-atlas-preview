@@ -11,7 +11,11 @@ longitude/latitude scale, lightly simplified, and constrained-triangulated
 with additional interior vertices. Islands under the display threshold were
 omitted. Lines and terrain are for visualization, not navigation or boundaries.
 
-Relief is procedural and intentionally exaggerated, not measured or derived
-from a digital elevation model. Contour lines follow that stylized surface and
-have no elevation units. A region highlight marks the vicinity of the supplied
-city center and is not an administrative boundary.
+The subdued North Korea, China, Russia and Japan silhouettes come from the
+same local Natural Earth edition (PRK, CHN, RUS, JPN). Those shapes were joined,
+clipped to the map surroundings and simplified separately from the foreground.
+
+Relief is procedural and intentionally exaggerated, not a digital elevation
+model. Ocean color uses distance from mapped shorelines with wider western
+shallows and a steeper eastern falloff; it does not show measured depth. A
+region highlight marks the vicinity of a city, not an administrative boundary.
