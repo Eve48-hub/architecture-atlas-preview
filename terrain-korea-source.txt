@@ -1,0 +1,17 @@
+SOUTH KOREA — MAP DATA AND RELIEF
+
+Coast and country outline: Natural Earth 1:10m Admin 0 Countries, v5.1.1.
+Natural Earth data are in the public domain. Data and terms:
+https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/
+https://www.naturalearthdata.com/about/terms-of-use/
+Input: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.1/geojson/ne_10m_admin_0_countries.geojson
+
+The Republic of Korea feature (ADM0_A3 KOR) was projected using a local
+longitude/latitude scale, lightly simplified, and constrained-triangulated
+with additional interior vertices. Islands under the display threshold were
+omitted. Lines and terrain are for visualization, not navigation or boundaries.
+
+Relief is procedural and intentionally exaggerated, not measured or derived
+from a digital elevation model. Contour lines follow that stylized surface and
+have no elevation units. A region highlight marks the vicinity of the supplied
+city center and is not an administrative boundary.
