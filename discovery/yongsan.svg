@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+<defs>
+ <radialGradient id="mist"><stop stop-color="#f7ebde"/><stop offset=".58" stop-color="#e9e5dd" stop-opacity=".8"/><stop offset="1" stop-color="#eaede5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="base"><stop stop-color="#706b65" stop-opacity=".7"/><stop offset=".60" stop-color="#a7a493" stop-opacity=".5"/><stop offset="1" stop-color="#c2c9b7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="west"><stop stop-color="#faf0db"/><stop offset="1" stop-color="#d8c9ad"/></linearGradient>
+ <linearGradient id="east" x2="1" y2="1"><stop stop-color="#e5d9ca"/><stop offset="1" stop-color="#9eaa9e"/></linearGradient>
+ <linearGradient id="recess" x2="0" y2="1"><stop stop-color="#2e474a"/><stop offset="1" stop-color="#77918b"/></linearGradient>
+ <linearGradient id="terra"><stop stop-color="#d59571"/><stop offset="1" stop-color="#93574e"/></linearGradient>
+ <pattern id="mesh" width="6" height="13" patternUnits="userSpaceOnUse"><path d="M1.2 0v13" stroke="#677975" stroke-width="1.5" opacity=".56"/><path d="M3.2 0v13" stroke="#fff3d9" stroke-width=".85" opacity=".8"/></pattern>
+ <g id="tree"><path d="M0 29V7" stroke="#6b6450" stroke-width="1.6"/><path d="M-9 15q-2-8 4-10 1-8 8-4 5 1 6 7 9 12-9 13-7 1-9-6Z" fill="#677d62"/><path d="M-7 11q3-7 12-4l3 2-12 4Z" fill="#a2a684"/></g>
+</defs>
+<ellipse cx="300" cy="177" rx="285" ry="166" fill="url(#mist)"/>
+<ellipse cx="297" cy="270" rx="281" ry="83" fill="url(#base)"/>
+<path d="M74 213h21v-32h15v-52h23v57h21v-30h26v27h29v74H78Zm310-24h43v-54h22v31h21v-50h23v48h17v21h30v64H373Z" fill="#a4ada0" opacity=".34"/>
+<path d="m107 262 136-51 259 44-159 68Z" fill="#b9b9a4" opacity=".57"/>
+<!-- Perforated cube: split neutral faces, punched garden void and fine fins -->
+<path d="m133 112 147-48 118 44-142 50Z" fill="#f3ead9"/>
+<path d="m133 112 123 46v119l-123-42Z" fill="url(#west)"/>
+<path d="m256 158 142-50v119l-142 50Z" fill="url(#east)"/>
+<path d="m149 120 107 40 126-45v101l-126 48-107-36Z" fill="url(#mesh)"/>
+<path d="m271 174 79-28v53l-79 28Z" fill="#eae8d9"/>
+<path d="m276 176 69-24v44l-69 25Z" fill="url(#recess)"/>
+<path d="m276 176 24 6 43-16v-14Zm0 45 69-25v-10l-46 17-23-4Z" fill="#a8b29a"/>
+<path d="m299 182 2 20m16-26v21m16-26v19" stroke="#c4c9b1" stroke-width="1"/>
+<path d="m281 214 6-12 8 8 8-13 12 4 10-14 9 8 7-10" fill="none" stroke="#9ba778" stroke-width="3.5"/>
+<path d="m155 196 70 25v18l-70-25Z" fill="#516966"/>
+<path d="m166 201v17m18-12v17m17-10v16m16-11v17" stroke="#c8c4aa" stroke-width="1.2"/>
+<path d="M136 114 256 158 396 108M256 158v119" fill="none" stroke="#fff5e4" stroke-width="3"/>
+<path d="m217 108 64-22 61 22-63 23Z" fill="#c0c8ae"/><path d="m230 109 51-16 48 15-50 17Z" fill="#889a82"/><path d="m250 113 31-12 23 8-30 12" fill="none" stroke="#d4cabb" stroke-width="5"/>
+<!-- Warm Leeum drum and charcoal annex -->
+<path d="m385 221 58-20 67 23-66 29Z" fill="#717e77"/>
+<path d="m444 253 66-29v32l-66 27Z" fill="#3b5351"/>
+<path d="m385 221 59 32v30l-59-26Z" fill="#586b64"/>
+<path d="M358 229v42c0 21 84 24 86-2v-42Z" fill="url(#terra)"/>
+<ellipse cx="401" cy="229" rx="43" ry="17" fill="#e4ae84"/>
+<ellipse cx="403" cy="228" rx="25" ry="9" fill="#855650"/><ellipse cx="403" cy="230" rx="17" ry="4" fill="#64716a"/>
+<path d="M360 239q42 23 82-1m-81 8q40 22 80-1m-80 8q40 22 80-1m-80 8q40 22 80-1m-79 8q43 22 78-1m-68-25v30m14-23v29m14-27v30m14-31v27m14-32v26" stroke="#f8c8a2" stroke-opacity=".54" stroke-width="1" fill="none"/>
+<use href="#tree" transform="translate(125 225) scale(1.4)"/><use href="#tree" transform="translate(152 245) scale(.9)"/><use href="#tree" transform="translate(331 253) scale(1.2)"/><use href="#tree" transform="translate(479 248) scale(1.2)"/>
+<path d="m101 285 43-4 74 18 103 7 98-24 78-7" stroke="#f4eadd" opacity=".32" stroke-width="8" fill="none"/>
+</svg>

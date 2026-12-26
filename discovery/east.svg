@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+<defs>
+ <radialGradient id="mist"><stop stop-color="#f5ede4"/><stop offset=".56" stop-color="#e6e8e1" stop-opacity=".83"/><stop offset="1" stop-color="#e4ebe5" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ground"><stop stop-color="#74817c" stop-opacity=".8"/><stop offset=".56" stop-color="#9ea59a" stop-opacity=".55"/><stop offset="1" stop-color="#c7d0c4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="skin" x2=".16" y2="1"><stop stop-color="#fff5e6"/><stop offset=".45" stop-color="#d8e1dc"/><stop offset=".8" stop-color="#9aafaf"/><stop offset="1" stop-color="#607d82"/></linearGradient>
+ <linearGradient id="base" x2="0" y2="1"><stop stop-color="#61767b"/><stop offset="1" stop-color="#263c45"/></linearGradient>
+ <linearGradient id="brick"><stop stop-color="#c68266"/><stop offset="1" stop-color="#8b5148"/></linearGradient>
+ <pattern id="mortar" width="18" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5h18M4 0v4m9 0v8" stroke="#ffddab" opacity=".43" stroke-width="1"/></pattern>
+ <clipPath id="curve"><path d="M72 226c37-28 37-74 103-100 47-20 125-23 191 2 27 11 48 29 52 46-4 46-81 82-167 93-85 11-146-11-179-41Z"/></clipPath>
+</defs>
+<ellipse cx="304" cy="178" rx="285" ry="169" fill="url(#mist)"/>
+<path d="M70 219h24v-43h22v-24h18v21h25v-70h22v61h22v-20h26v43h32v37zM334 192h24v-31h25v-37h17v51h30v-71h27v54h22v-19h22v104H334Z" fill="#a9b1aa" opacity=".45"/>
+<ellipse cx="298" cy="270" rx="282" ry="82" fill="url(#ground)"/>
+<path d="m82 248 162-41 280 31 15 31-205 51Z" fill="#adae9f" opacity=".49"/>
+<!-- Industrial workshop with sawtooth profiles -->
+<path d="m372 166 18-11 17 10 25-17 19 12 25-17 23 16 14-4 9 34-143 30Z" fill="#dbab86"/>
+<path d="m390 155 14 30 15-4-12-16m25-17 18 26 12-3-11-11m25-17 16 21 13-3-6-2" fill="#e6cab0"/>
+<path d="m390 155 14 30 15-4-12-16m25-17 18 26 12-3-11-11m25-17 16 21 13-3-6-2" stroke="#765747" stroke-width="2" fill="none"/>
+<path d="m378 199 143-34v68l-143 37Z" fill="url(#brick)"/>
+<path d="m378 199 143-34v68l-143 37Z" fill="url(#mortar)"/>
+<path d="m390 207 25-6v27l-25 6zm34-8 25-6v26l-25 6zm34-8 24-6v26l-24 6zm33-9 24-6v25l-24 6Z" fill="#3e5051"/>
+<path d="m394 220 17-4m-8-10v20m25-12 18-5m-9-8v17m26-12 15-4m-7-9v17m23-12 17-4m-8-9v17" stroke="#daaa7f" stroke-width="1.3"/>
+<path d="m480 239 23-6v-19l-23 6Z" fill="#db9b68"/>
+<!-- Low fluid shell, offset ribs and recessed nighttime glazing -->
+<path d="M72 226c-3 27 40 64 148 65 81 0 193-41 198-117Z" fill="url(#base)"/>
+<path d="M85 240q34 38 125 41 120-3 180-57-107 49-201 44-70-4-104-28Z" fill="#625b54"/>
+<path d="M101 248q46 30 116 28 92-2 161-44-83 42-172 39-66-1-105-23Z" fill="#f2c58f"/>
+<path d="M72 226c37-28 37-74 103-100 47-20 125-23 191 2 27 11 48 29 52 46-4 46-81 82-167 93-85 11-146-11-179-41Z" fill="url(#skin)"/>
+<g clip-path="url(#curve)" fill="none" stroke="#637d81" stroke-opacity=".55" stroke-width="1.7">
+ <path d="M64 225q203 55 369-81m-346 56q184 63 337-68m-328 51q184 51 329-68m-314 52q152 50 298-54m-288 40q172 42 270-46m-254 34q124 37 250-45m-233 35q115 25 212-43m-193 33q106 23 181-39m-169 30q84 20 153-32m-240 157q183 49 334-79"/>
+ <path d="M146 120q42 29 14 63t8 84m18-155q41 41 16 75t1 80m27-166q43 39 19 81t-8 86m28-167q45 54 30 79t-13 88m29-163q51 47 27 71t-14 81m28-136q42 30 25 58t-8 62" stroke-opacity=".29"/>
+</g>
+<path d="M80 223q43-47 88-70 79-43 169-23" stroke="#fff7e9" stroke-width="4" stroke-linecap="round" fill="none" opacity=".86"/>
+<path d="M205 298q74 11 155-18m39 3 75-20 48 1" fill="none" stroke="#f2e6d0" stroke-opacity=".56" stroke-width="3" stroke-linecap="round"/>
+<path d="M526 240v23m-21 2v14" stroke="#6e6353" stroke-width="2"/><path d="M513 247q-1-11 9-14 15-1 15 13-12 12-24 1Zm-18 25q-4-9 5-13 10-3 13 9-9 10-18 4Z" fill="#7b8f78"/>
+</svg>

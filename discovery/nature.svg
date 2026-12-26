@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+<defs>
+ <radialGradient id="sky"><stop stop-color="#f4e1b6"/><stop offset=".51" stop-color="#e8e8d1" stop-opacity=".82"/><stop offset="1" stop-color="#e8ece0" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ground"><stop stop-color="#667a5e" stop-opacity=".92"/><stop offset=".53" stop-color="#879978" stop-opacity=".7"/><stop offset="1" stop-color="#b4c2ab" stop-opacity="0"/></radialGradient>
+ <linearGradient id="far" x2="0" y2="1"><stop stop-color="#899f9a"/><stop offset="1" stop-color="#ced7bc" stop-opacity="0"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#476a62"/><stop offset="1" stop-color="#6b8774" stop-opacity=".22"/></linearGradient>
+ <linearGradient id="canvas" x2="0" y2="1"><stop stop-color="#ffe6a9"/><stop offset="1" stop-color="#df9e60"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffd87a"/><stop offset="1" stop-color="#ffc262" stop-opacity="0"/></radialGradient>
+ <g id="fir"><path d="M0 0-5 11h3l-7 9h5l-8 9h10v7h4v-7h10l-8-9h5l-7-9h3Z" fill="#38574d"/><path d="M0 1v26h10l-6-7h4l-6-9h3Z" fill="#627e64"/></g>
+</defs>
+<ellipse cx="303" cy="165" rx="285" ry="159" fill="url(#sky)"/>
+<circle cx="388" cy="92" r="29" fill="#f4e3af" opacity=".89"/>
+<path d="M37 221l49-43 41-22 43-62 16 2 22-31 28 37 14 5 31 31 24-11 48 44 31-31 23 8 16-26 29 5 58 56 53 36v38H37Z" fill="url(#far)"/>
+<path d="m169 94 16 3 23-32 28 37 14 5 25 29-37-20-18-7-17-21-20 33-28 2-28 33 9-24Z" fill="#dbe2d1" opacity=".59"/>
+<path d="M68 225 99 204l28-23 27 6 26-23 27 4 24-33 26 13 10-11 39-27 31 20 16 2 35 37 33 4 26 29 41-12 61 44-29 26H90Z" fill="url(#hill)"/>
+<path d="m233 137 23 12 11-11 39-28 31 20 16 2 35 37-41-24-13 2-25-23-15 22-24 2-23 16-29 13Z" fill="#8eaa97" opacity=".66"/>
+<ellipse cx="301" cy="267" rx="273" ry="83" fill="url(#ground)"/>
+<path d="M22 235q121-26 226-8t320-11-16 19q-109 31-243 11t-280 10Z" fill="#e0e6d6" opacity=".44"/>
+<path d="M74 274q92-22 154-7t152 12q71-16 137-15-59 14-110 28-84 21-170-8-73-17-153-3Z" fill="#cbd4b4" opacity=".7"/>
+<g opacity=".75"><use href="#fir" transform="translate(140 197) scale(.83)"/><use href="#fir" transform="translate(154 184) scale(1.2)"/><use href="#fir" transform="translate(174 195) scale(.85)"/><use href="#fir" transform="translate(192 195) scale(.65)"/><use href="#fir" transform="translate(426 186) scale(1.01)"/><use href="#fir" transform="translate(447 180) scale(1.35)"/><use href="#fir" transform="translate(470 192) scale(.86)"/><use href="#fir" transform="translate(483 203) scale(.63)"/></g>
+<use href="#fir" transform="translate(101 202) scale(1.59)"/><use href="#fir" transform="translate(129 218) scale(1.07)"/><use href="#fir" transform="translate(413 215) scale(1.72)"/><use href="#fir" transform="translate(456 228) scale(1.25)"/><use href="#fir" transform="translate(478 239) scale(.76)"/>
+<!-- The camp: warmly lit ridge tent, flysheet and pegged lines -->
+<ellipse cx="278" cy="282" rx="111" ry="23" fill="#465957" opacity=".44"/>
+<path d="m179 273 55-62 75-9 69 59-80 30Z" fill="url(#canvas)"/>
+<path d="m234 211 75-9 69 59-80 30Z" fill="#a5724b"/>
+<path d="m234 211 64 80-119-18Z" fill="#f4c981"/>
+<path d="m232 226 41 55-76-11Z" fill="#8c6248"/>
+<path d="m232 226 14 49-43-6Z" fill="#ffd58e"/>
+<path d="m244 256 5 19 21 4Z" fill="#684c40"/>
+<path d="m165 275 69-64 75-9 78 63m-153-54 71 84m4-93 33 80" fill="none" stroke="#f7dc9c" stroke-width="2.6" stroke-linecap="round"/>
+<path d="m163 275 71-64 69 86m74-35 18 5" fill="none" stroke="#565d4b" stroke-width="1.6"/>
+<ellipse cx="335" cy="296" rx="44" ry="33" fill="url(#glow)" opacity=".8"/>
+<path d="m326 302 22-4m-22-1 21 6" stroke="#704c3d" stroke-width="3.6" stroke-linecap="round"/><path d="M329 295q-2-5 5-10l2-7q10 11 5 16-5 5-12 1Z" fill="#f1a553"/><path d="M334 295q-2-4 4-9 4 7-4 9Z" fill="#ffe5a0"/>
+<path d="M71 290q49-12 92 0m183 25q55-16 123-16m-276 8 39 8" fill="none" stroke="#dce3cd" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+</svg>

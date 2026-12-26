@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+<defs>
+ <radialGradient id="mist"><stop stop-color="#f4ecd0"/><stop offset=".61" stop-color="#eaeada" stop-opacity=".81"/><stop offset="1" stop-color="#e9efe7" stop-opacity="0"/></radialGradient>
+ <radialGradient id="earth"><stop stop-color="#6d7770" stop-opacity=".72"/><stop offset=".52" stop-color="#8e9c87" stop-opacity=".48"/><stop offset="1" stop-color="#c8d2bd" stop-opacity="0"/></radialGradient>
+ <linearGradient id="brick" x2="1" y2="1"><stop stop-color="#e5b78d"/><stop offset="1" stop-color="#ab6954"/></linearGradient>
+ <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#53696a"/><stop offset="1" stop-color="#1c373b"/></linearGradient>
+ <linearGradient id="plaster" x2="0" y2="1"><stop stop-color="#f9dcab"/><stop offset="1" stop-color="#c58c65"/></linearGradient>
+ <pattern id="courses" width="22" height="9" patternUnits="userSpaceOnUse"><path d="M0 8.5h22M5 0v4m11 0v5" stroke="#fff1d2" stroke-opacity=".28" stroke-width=".8"/></pattern>
+ <g id="pine"><path d="M0 47V13m0 22-10-9m10 6 14-8" stroke="#595848" stroke-width="2.4"/><path d="M-20 24q-6-11 6-13 3-13 17-7 11-4 15 8 10 2 8 7-3 8-21 8-20 9-25-3Z" fill="#536b57"/><path d="M-17 17Q-9 8 3 9q13-2 16 6-14-4-27 5Z" fill="#91a686"/></g>
+</defs>
+<ellipse cx="300" cy="174" rx="291" ry="172" fill="url(#mist)"/>
+<path d="M72 203q44-67 91-70 43-51 93-27 23-12 60-4 57-51 118 8 39 9 82 81Z" fill="#a8b196" opacity=".43"/>
+<ellipse cx="294" cy="274" rx="285" ry="84" fill="url(#earth)"/>
+<path d="M111 265 280 312l210-54-91-41z" fill="#bac0a5" opacity=".64"/>
+<!-- Sandstone gallery and its recessed courtyard -->
+<path d="m195 139 129-49 135 30-140 50Z" fill="#f7d5a7"/>
+<path d="m195 139 124 31v70l-124-32Z" fill="#b58067"/>
+<path d="m319 170 140-50v72l-140 48Z" fill="url(#brick)"/>
+<path d="m195 139 124 31 140-50v72l-140 48-124-32Z" fill="url(#courses)"/>
+<path d="m342 183 98-32v28l-98 33z" fill="#43585a"/>
+<path d="m346 185 90-30v9l-90 30m19-15v22m24-30v22m23-30v22" fill="#638080" stroke="#d5a482" stroke-width="1.6"/>
+<path d="m203 171 92 24v23l-92-24Z" fill="#3b5353"/>
+<path d="m199 140 120 29 138-49" fill="none" stroke="#fff4cc" stroke-width="3"/>
+<use href="#pine" transform="translate(451 169) scale(1.38)"/><use href="#pine" transform="translate(138 184) scale(.9)"/>
+<!-- Stepped timber hanok, glazed tiled roof and curved eaves -->
+<path d="m143 249 100-32 119 30-91 52Z" fill="#667d68" opacity=".7"/>
+<path d="m151 217 104 25v37l-104-26Z" fill="#96664e"/>
+<path d="m255 242 97-37v44l-97 30Z" fill="url(#plaster)"/>
+<path d="m262 245 84-32v26l-84 30Z" fill="#674e3f"/>
+<path d="m266 249 16-6v15l-16 6zm21-8 16-6v15l-16 6zm21-8 16-6v15l-16 6zm21-8 13-5v14l-13 5Z" fill="#e3b875"/>
+<path d="M267 254l75-27m-68 20v14m21-22v15m21-23v15m21-22v14" fill="none" stroke="#704f3f" stroke-width="1.5"/>
+<path d="M134 218q29-15 57-50 44 15 107 18-24 28-39 60-80-11-125-28Z" fill="#3c5a5c"/>
+<path d="M191 168q54-12 92-30 27 31 94 52-30 25-118 56 17-38 39-60-63-3-107-18Z" fill="url(#tile)"/>
+<path d="M131 214q32-13 58-47 44 15 109 18l-4 6q-61-1-105-17-28 30-49 43Zm129 30q79-26 117-55l3 6q-32 26-122 56-82-10-128-33l1-5q61 19 129 31Z" fill="#253d40"/>
+<path d="M216 163q49 15 99 15m-82-21q50 18 94 18m-73-25q33 16 90 20m-68-29q25 16 77 27m-148 16q-16 24-45 38m64-32q-16 25-43 39m64-34q-15 25-39 39m61-36q-13 23-32 41m76-56q-18 28-39 55m57-61q-16 29-32 51m49-49q-13 22-24 40m39-37-13 24" stroke="#81908b" stroke-opacity=".58" stroke-width="2" fill="none"/>
+<path d="m153 251 102 26 96-30 8 6-101 34-108-28z" fill="#b0a78e"/>
+<use href="#pine" transform="translate(378 228) scale(1.1)"/><use href="#pine" transform="translate(110 224) scale(.82)"/>
+<path d="M69 286q78-22 124 5t142 14q127-43 208-27" stroke="#e9e9d7" stroke-opacity=".33" stroke-width="7" fill="none"/>
+</svg>
